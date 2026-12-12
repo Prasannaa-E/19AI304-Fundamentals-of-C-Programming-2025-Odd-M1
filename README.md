@@ -26,19 +26,21 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
-#include <stdio.h>
-int main()
-{
-    int integer=10;
-    float float_number=3.14;
-    char character='A';
-    char string[]="Hello C";
-    printf("%d",integer);
-    printf("%f",float_number);
-    printf("%c",character);
-    printf("%s",string);
-    return 0;
-}
+
+    #include <stdio.h>
+    int main()
+    {
+        int integer=10;
+        float float_number=3.14;
+        char character='A';
+        char string[]="Hello C";
+        printf("%d",integer);
+        printf("%f",float_number);
+        printf("%c",character);
+        printf("%s",string);
+        return 0;
+    }
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
