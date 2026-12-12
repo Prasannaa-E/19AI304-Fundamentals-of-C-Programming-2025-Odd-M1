@@ -30,18 +30,17 @@ To build a C program that prints integer, float,character, and string literals o
     #include <stdio.h>
     int main()
     {
-        int integer=10;
-        float float_number=3.14;
-        char character='A';
-        char string[]="Hello C";
-        printf("%d",integer);
-        printf("%f",float_number);
-        printf("%c",character);
-        printf("%s",string);
+        printf("Example for integer: %d and its size in byte: %d\n",10,sizeof(10));
+        printf("Example for floating number: %f and its size in byte: %d\n",3.14,sizeof(3.14));
+        printf("Example for character: %c and its size in byte: %d\n",'A',sizeof('A'));
+        printf("Example for string: %s and its size in byte: %d\n","Hello",sizeof("Hello C"));
         return 0;
     }
 
+
 # Output:
+<img width="1715" height="260" alt="image" src="https://github.com/user-attachments/assets/56e3936e-e9eb-494f-a8fd-7e0371c0a26e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -72,7 +71,18 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+    #include <stdio.h>
+    #define PI 3.14159
+    int main()
+    {
+        const int DAYS=7;
+        printf("Example for Macro constant (PI): %.5f\n",PI);
+        printf("Example for constant variable (DAYS): %d",DAYS);
+        return 0;
+    }  
 # Output:
+<img width="1725" height="230" alt="image" src="https://github.com/user-attachments/assets/ee3ecc71-e356-4c3a-8e70-b131643fc933" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -96,8 +106,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+    #include <stdio.h>
+    int main()
+    {
+        int integer=10;
+        float float_number=2.001;
+        double double_number=1.23456789101112;
+        char character='C';
+    
+        printf("Declared int: %d\n",integer);
+        printf("Declared float: %f\n",float_number);
+        printf("Declared double: %lf\n,double_number);
+        printf("Declared Char: %c\n",character);
+        return 0;
+    }
 # Output:
+<img width="1718" height="337" alt="image" src="https://github.com/user-attachments/assets/88d4b719-32fe-4b46-a8d4-2fcc1f4f77f5" />
+
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
+
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -135,7 +163,31 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+    #include <stdio.h>
+    int main() 
+    {
+        int a, b;
+        printf("Enter two integers (a and b): ");
+        scanf("%d %d", &a, &b);
+        printf("Arithmetric operation\n");
+        printf("Sum (a + b) = %d\n", a + b);
+        printf("Difference (a - b) = %d\n", a - b);
+        printf("Product (a * b) = %d\n", a * b);
+        printf("Quotient (a / b) = %d\n", a / b);
+        printf("Remainder (a %% b) = %d\n", a % b);
+        printf("\nBit-wise  operation:\n");
+        printf("Bitwise AND (a & b) = %d\n", a & b);
+        printf("Bitwise OR (a | b) = %d\n", a | b);
+        printf("Bitwise XOR (a ^ b) = %d\n", a ^ b);
+        printf("Left Shift (a << b) = %d\n", a << b);
+        printf("Right Shift (a >> b) = %d\n", a >> b);
+        printf("Bitwise NOT of a (~a) = %d\n", ~a);
+        printf("Bitwise NOT of b (~b) = %d\n", ~b);
+        return 0;
+    }
 # Output:
+<img width="1720" height="495" alt="image" src="https://github.com/user-attachments/assets/b88c2775-fcf0-4ecf-a258-573b5796c282" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -180,7 +232,36 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+    #include <stdio.h>
+    int main()
+    {
+        char ch;
+        printf("Enter a character :");
+        scanf("%c",&ch);
+        if ('0'<=ch&&ch<='9')
+        {
+            printf("Digit");
+        }
+        else if (('A'<=ch&&ch<='Z')||('a'<=ch&&ch<='z'))
+        {
+            if (ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+            {
+                printf("Vowel");
+            }
+            else
+            {
+                printf("Consonant");
+            }
+        }
+        else
+        {
+            printf("Special Symbol");
+        }
+        return 0;
+    }
 # Output:
+<img width="1713" height="592" alt="image" src="https://github.com/user-attachments/assets/ec09ae4b-e60d-4ef9-9c2e-53fd0343d82f" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
