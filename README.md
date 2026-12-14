@@ -24,20 +24,11 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
-
-    #include <stdio.h>
-    int main()
-    {
-        printf("Example for integer: %d and its size in byte: %d\n",10,sizeof(10));
-        printf("Example for floating number: %f and its size in byte: %d\n",3.14,sizeof(3.14));
-        printf("Example for character: %c and its size in byte: %d\n",'A',sizeof('A'));
-        printf("Example for string: %s and its size in byte: %d\n","Hello",sizeof("Hello C"));
-        return 0;
-    }
-
+<img width="958" height="260" alt="image" src="https://github.com/user-attachments/assets/72fcd41e-ea43-43ad-911f-88e469ecb2f2" />
 
 # Output:
-<img width="1715" height="260" alt="image" src="https://github.com/user-attachments/assets/56e3936e-e9eb-494f-a8fd-7e0371c0a26e" />
+<img width="755" height="177" alt="image" src="https://github.com/user-attachments/assets/d96de568-ed87-4505-8570-c05ebe39411d" />
+
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -69,17 +60,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
-    #include <stdio.h>
-    #define PI 3.14159
-    int main()
-    {
-        const int DAYS=7;
-        printf("Example for Macro constant (PI): %.5f\n",PI);
-        printf("Example for constant variable (DAYS): %d",DAYS);
-        return 0;
-    }  
+<img width="960" height="263" alt="image" src="https://github.com/user-attachments/assets/d5723f3a-c0a3-4ab8-93d6-044bfb964891" />   
+
 # Output:
-<img width="1725" height="230" alt="image" src="https://github.com/user-attachments/assets/ee3ecc71-e356-4c3a-8e70-b131643fc933" />
+<img width="737" height="150" alt="image" src="https://github.com/user-attachments/assets/010862ea-360a-4313-82ae-beb29c99f2cc" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -104,22 +88,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-    #include <stdio.h>
-    int main()
-    {
-        int integer=10;
-        float float_number=2.001;
-        double double_number=1.23456789101112;
-        char character='C';
-    
-        printf("Declared int: %d\n",integer);
-        printf("Declared float: %f\n",float_number);
-        printf("Declared double: %lf\n,double_number);
-        printf("Declared Char: %c\n",character);
-        return 0;
-    }
+<img width="958" height="340" alt="image" src="https://github.com/user-attachments/assets/4e38b8e1-739b-40b7-b353-f95c2bd4d780" />
+
 # Output:
-<img width="1718" height="337" alt="image" src="https://github.com/user-attachments/assets/88d4b719-32fe-4b46-a8d4-2fcc1f4f77f5" />
+<img width="755" height="172" alt="image" src="https://github.com/user-attachments/assets/1f7e82fd-f6e8-44f8-9118-820ab09c01a4" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -161,30 +133,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-    #include <stdio.h>
-    int main() 
-    {
-        int a, b;
-        printf("Enter two integers (a and b): ");
-        scanf("%d %d", &a, &b);
-        printf("Arithmetric operation\n");
-        printf("Sum (a + b) = %d\n", a + b);
-        printf("Difference (a - b) = %d\n", a - b);
-        printf("Product (a * b) = %d\n", a * b);
-        printf("Quotient (a / b) = %d\n", a / b);
-        printf("Remainder (a %% b) = %d\n", a % b);
-        printf("\nBit-wise  operation:\n");
-        printf("Bitwise AND (a & b) = %d\n", a & b);
-        printf("Bitwise OR (a | b) = %d\n", a | b);
-        printf("Bitwise XOR (a ^ b) = %d\n", a ^ b);
-        printf("Left Shift (a << b) = %d\n", a << b);
-        printf("Right Shift (a >> b) = %d\n", a >> b);
-        printf("Bitwise NOT of a (~a) = %d\n", ~a);
-        printf("Bitwise NOT of b (~b) = %d\n", ~b);
-        return 0;
-    }
+ <img width="960" height="522" alt="image" src="https://github.com/user-attachments/assets/16dcb4fb-e700-471c-a30c-fc0759bd66c5" />
+
 # Output:
-<img width="1720" height="495" alt="image" src="https://github.com/user-attachments/assets/b88c2775-fcf0-4ecf-a258-573b5796c282" />
+<img width="757" height="392" alt="image" src="https://github.com/user-attachments/assets/c05ba5d8-3a2b-4a53-9185-0ce7b398a8d7" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -230,35 +182,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-    #include <stdio.h>
-    int main()
-    {
-        char ch;
-        printf("Enter a character :");
-        scanf("%c",&ch);
-        if ('0'<=ch&&ch<='9')
-        {
-            printf("Digit");
-        }
-        else if (('A'<=ch&&ch<='Z')||('a'<=ch&&ch<='z'))
-        {
-            if (ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U'||ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
-            {
-                printf("Vowel");
-            }
-            else
-            {
-                printf("Consonant");
-            }
-        }
-        else
-        {
-            printf("Special Symbol");
-        }
-        return 0;
-    }
+  <img width="967" height="606" alt="image" src="https://github.com/user-attachments/assets/c8bc423b-251a-4549-812e-6372229d5043" />
+
 # Output:
-<img width="1713" height="592" alt="image" src="https://github.com/user-attachments/assets/ec09ae4b-e60d-4ef9-9c2e-53fd0343d82f" />
+<img width="745" height="315" alt="image" src="https://github.com/user-attachments/assets/fcf00b49-8785-408b-b857-bedd78277799" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
