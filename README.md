@@ -184,7 +184,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-  <img width="967" height="606" alt="image" src="https://github.com/user-attachments/assets/c8bc423b-251a-4549-812e-6372229d5043" />
+ <img width="737" height="357" alt="image" src="https://github.com/user-attachments/assets/df12a20b-bb43-4a0c-944c-beeff00f8925" />
+
 
 # Output:
 <img width="745" height="315" alt="image" src="https://github.com/user-attachments/assets/fcf00b49-8785-408b-b857-bedd78277799" />
